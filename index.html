@@ -4,26 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Резюме — Полігай Дмитро</title>
+    <!-- 1. Зовнішній спосіб підключення CSS (External) -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- 2. Внутрішній спосіб підключення CSS (Internal) -->
+    <style>
+        .role-tag {
+            display: inline-block;
+            background-color: #1e293b;
+            color: #38bdf8;
+            padding: 3px 10px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            margin-bottom: 10px;
+        }
+    </style>
 </head>
 <body>
-    <header>
+    <header id="main-header">
         <h1>Полігай Дмитро</h1>
-        <p>Молодший бакалавр зі спеціальності 122 «Комп'ютерні науки» | Network &amp; Systems Enthusiast</p>
-        <ul>
-            <li>Email: <a href="mailto:dmytro.polihai@example.com">dmytro.polihai@example.com</a></li>
-            <li>GitHub: <a href="https://github.com/username" target="_blank">github.com/username</a></li>
+        <p class="subtitle">Молодший бакалавр зі спеціальності 122 «Комп'ютерні науки»</p>
+        <span class="role-tag">Network &amp; Systems Security Enthusiast</span>
+        <ul class="contact-list">
+            <li>Email: <a href="mailto:dmytro.polihai.kbz.2026@lpnu.ua">dmytro.polihai.kbz.2026@lpnu.ua</a></li>
+            <li>GitHub: <a href="https://github.com/Dimazszs" target="_blank">github.com/Dimazszs</a></li>
             <li>Місто: Україна</li>
         </ul>
     </header>
 
-    <main>
-        <section>
+    <main class="container">
+        <section class="card">
             <h2>Про мене</h2>
             <p>Здобув ступінь молодшого бакалавра за спеціальністю 122 «Комп'ютерні науки». Спеціалізуюся на комп'ютерних мережах, мережевій безпеці та адмініструванні систем. Впевнено працюю в командному рядку Linux та Windows, пишу скрипти для автоматизації рутинних задач і прагну розвиватися у сфері мережевої інженерії та кіберзахисту.</p>
         </section>
 
-        <section>
+        <section class="card card-half">
             <h2>Досвід та практика</h2>
             <article>
                 <h3>Виробнича практика в ІТ-компанії</h3>
                 <p><em>Стажер / Технічний спеціаліст</em></p>
+                <ul>
+                    <li>Робота з мережевою інфраструктурою, базове налаштування та діагностика мережевих з'єднань.</li>
+                    <li>Адміністрування робочих середовищ на базі Linux і Windows через командний рядок.</li>
+                    <li>Написання допоміжних скриптів для автоматизації системних перевірок та обробки логів.</li>
+                </ul>
+            </article>
+            <article>
+                <h3>Навчальний проєкт: Аналіз безпеки трафіку</h3>
+                <p><em>2026</em></p>
+                <ul>
+                    <li>Дослідження роботи протоколів HTTP/HTTPS, DNS, TCP/IP та TLS-шифрування за допомогою Chrome DevTools.</li>
+                    <li>Розробка та стилізація вебінтерфейсів на HTML5, CSS3 та React.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section class="card card-half">
+            <h2>Освіта та навички</h2>
+            <p><strong>Молодший бакалавр, спеціальність 122 «Комп'ютерні науки»</strong></p>
+            <p>Поточне навчання: Бакалаврат (група КБ21-з)</p>
+            <ul>
+                <li><strong>Мережі та безпека:</strong> стек протоколів TCP/IP, DNS, HTTP/HTTPS, TLS, базові принципи захисту мереж.</li>
+                <li><strong>ОС та термінал:</strong> впевнена робота в терміналі Linux (Bash) та Windows (PowerShell / CMD).</li>
+                <li><strong>Скриптові мови та веб:</strong> Bash, Python / PowerShell, HTML5, CSS3, React, Git та GitHub.</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- 3. Вбудований спосіб підключення CSS (Inline) -->
+    <footer style="border-top: 1px solid #cbd5e1; padding-top: 12px;">
+        <p>&copy; 2026 Полігай Дмитро. Всі права захищено.</p>
+    </footer>
+</body>
+</html>
